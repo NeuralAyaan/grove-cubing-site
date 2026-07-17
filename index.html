@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Grove Cubing Club</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav">
+    <a href="#top" class="nav-logo">Grove Cubing</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#meetings">Meetings</a>
+      <a href="#curriculum">Curriculum</a>
+      <a href="#join" class="nav-cta">Join</a>
+    </nav>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="top">
+    <div class="hero-text">
+      <p class="eyebrow">The Grove &middot; Rubik&rsquo;s Cube Club</p>
+      <h1>Solve.<br>Compete.<br>Belong.</h1>
+      <p class="hero-sub">
+        A club for anyone who wants to get faster, learn new methods, or just turn a cube for the first time.
+        No experience required &mdash; bring your own cube, or borrow one of ours.
+      </p>
+      <div class="hero-actions">
+        <a href="#join" class="btn btn-primary">How to join</a>
+        <a href="#about" class="btn btn-ghost">Learn more</a>
+      </div>
+      <div class="scramble">
+        <span class="scramble-label">Scramble</span>
+        <span class="scramble-text" id="scrambleText">R U R' U'</span>
+      </div>
+    </div>
+
+    <div class="hero-cube" aria-hidden="true">
+      <div class="cube">
+        <div class="face front"></div>
+        <div class="face back"></div>
+        <div class="face right"></div>
+        <div class="face left"></div>
+        <div class="face top"></div>
+        <div class="face bottom"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section" id="about">
+    <div class="section-head">
+      <span class="section-index">About</span>
+      <h2>What we're about</h2>
+    </div>
+    <div class="section-body">
+      <!-- EDIT ME: replace this paragraph with your own description of the club -->
+      <p>
+        The Grove Cubing Club is a space for speedcubers and beginners alike to practice together,
+        trade tips, and get ready for competitions. Whether you're chasing a personal best or just
+        learned the white cross last week, you've got a seat at the table.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== MEETINGS ===== -->
+  <section class="section section-alt" id="meetings">
+    <div class="section-head">
+      <span class="section-index">Meetings</span>
+      <h2>Time &amp; location</h2>
+    </div>
+    <div class="section-body">
+      <div class="notice">
+        <p>
+          Club registration at The Grove opens in <strong>August</strong>. Meeting times and location
+          will be posted here as soon as they're confirmed &mdash; check back soon, or join the list below
+          to get notified first.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CURRICULUM ===== -->
+  <section class="section" id="curriculum">
+    <div class="section-head">
+      <span class="section-index">Curriculum</span>
+      <h2>What you'll learn</h2>
+    </div>
+    <div class="section-body curriculum">
+
+      <div class="curriculum-stage">
+        <h3>Stage 1 <span class="stage-tag">Beginner method &middot; layer by layer</span></h3>
+        <p class="stage-goal">Goal: get everyone solving, no matter how slow. About 7 algorithms total.</p>
+        <ol class="week-list">
+          <li>
+            <strong>Week 1 &mdash; Notation + white cross</strong>
+            <ul>
+              <li>Notation, how to hold the cube, reading scrambles</li>
+              <li>White cross &mdash; intuitive, logic-based, no algorithms needed</li>
+              <li>Homework: solve the cross repeatedly on different scrambles</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Week 2 &mdash; White corners</strong>
+            <ul>
+              <li>Finish the first layer</li>
+              <li>1 algorithm (<code>R U R' U'</code>) &mdash; taught as a tool, not a random trick</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Week 3 &mdash; Middle layer edges</strong>
+            <ul>
+              <li>Insert the 4 edge pieces</li>
+              <li>2 algorithms (left insert / right insert)</li>
+              <li>This is where people get confused &mdash; go slow</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Week 4 &mdash; Yellow cross</strong>
+            <ul>
+              <li>Only 2 cases, not bad</li>
+              <li>The "fish shape" &mdash; show it visually, not just algorithms</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Week 5 &mdash; Corners + finish</strong>
+            <ul>
+              <li>Position corners (even if twisted wrong)</li>
+              <li>Twist them into place</li>
+              <li>Last algorithm &mdash; permute edges</li>
+            </ul>
+          </li>
+        </ol>
+        <p class="checkpoint">Checkpoint: everyone solving untimed by now, probably 1&ndash;3 minutes. Speed comes later.</p>
+      </div>
+
+      <div class="curriculum-stage">
+        <h3>Stage 2 <span class="stage-tag">Intro to CFOP</span></h3>
+        <p class="stage-goal">Cross, F2L, OLL, PLL.</p>
+        <ol class="week-list" start="6">
+          <li>
+            <strong>Week 6&ndash;7 &mdash; Cross upgrade</strong>
+            <ul>
+              <li>Plan the cross in your head during 15-second inspection, before touching the cube</li>
+              <li>Goal: cross under ~8 seconds, no looking mid-solve</li>
+              <li>Practicing with eyes closed after planning actually helps</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Week 8&ndash;10 &mdash; F2L (first two layers)</strong>
+            <ul>
+              <li>The biggest step &mdash; replaces steps 2 and 3 from the beginner method</li>
+              <li>Solve corner + edge pairs together instead of one at a time</li>
+              <li>Start intuitive first, don't hand out the algorithm sheet right away</li>
+              <li>A couple weeks in, give the full 41-case sheet for the annoying ones</li>
+              <li>Can take a month+ to feel normal &mdash; that's expected</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Week 11&ndash;12 &mdash; 2-look OLL</strong>
+            <ul>
+              <li>~8&ndash;9 algorithms instead of the full 57, gets all yellow up</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Week 13 &mdash; 2-look PLL</strong>
+            <ul>
+              <li>~6 algorithms, positions the last layer</li>
+              <li>Basically done with 2-look CFOP now &mdash; ~16ish algorithms total plus F2L intuition</li>
+            </ul>
+          </li>
+        </ol>
+        <p class="checkpoint">Checkpoint: most land around 25&ndash;40 seconds with practice. A lot of people are happy stopping here &mdash; that's fine, no pressure to push past it.</p>
+      </div>
+
+      <div class="curriculum-stage">
+        <h3>Stage 3 <span class="stage-tag">Advanced CFOP &middot; optional</span></h3>
+        <p class="stage-goal">For the competitive ones &mdash; not forced on everyone.</p>
+        <ul class="week-list">
+          <li><strong>Full OLL</strong> (57 algorithms) &mdash; one-look instead of two. Learned in small batches of 5&ndash;6, grouped by shape rather than randomly</li>
+          <li><strong>Full PLL</strong> (21 algorithms) &mdash; most are already known from 2-look, just filling gaps</li>
+          <li><strong>Cross+1 / X-Cross</strong> &mdash; planning the cross and first F2L pair during inspection, a hard skill</li>
+          <li><strong>Advanced F2L</strong> &mdash; multislotting, avoiding rotations, using empty slots</li>
+          <li><strong>Lookahead</strong> &mdash; the real thing separating fast from slow solvers. Not really algorithm-learnable, just reps and awareness. Untimed practice focused on lookahead, not speed</li>
+          <li><strong>Extras if interested:</strong> color neutrality, finger tricks, maybe Roux or ZZ for fun</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== JOIN ===== -->
+  <section class="section section-join" id="join">
+    <div class="section-head">
+      <span class="section-index">Join</span>
+      <h2>Ready to cube with us?</h2>
+    </div>
+    <div class="section-body">
+      <p>Registration opens in August alongside the rest of The Grove's clubs. Reach out any time before then with questions.</p>
+      <a href="mailto:your-email@example.com" class="btn btn-primary">Email the club</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>The Grove Cubing Club</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
